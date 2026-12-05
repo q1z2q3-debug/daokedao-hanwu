@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW002《第二回 儒術》图"""
+"""HW002《第二回 儒术》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -9,7 +9,7 @@ A_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　對策</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　对策</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M104 190 L120 190 L120 268 L104 268 Z" stroke-width="0.28"/>
@@ -22,15 +22,15 @@ A_HTML = r"""
       <path d="M112 200 L112 210 M134 200 L134 210 M156 200 L156 210 M178 200 L178 210" stroke-width="0.04"/>
       <path d="M104 268 L100 272 M186 268 L190 272" stroke-width="0.06"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">四行　兩繩　一策</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">其言百　而其歸一</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">四行　两绳　一策</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">其言百　而其归一</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一束对策</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">百余人至　第其高下</text>
   </g>
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　堂圖</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　堂图</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1" transform="translate(-238 0)">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M580 188 L664 188 L664 258 L580 258 Z" stroke-width="0.3"/>
@@ -43,10 +43,10 @@ A_HTML = r"""
       <path d="M596 258 L596 266 M648 258 L648 266" stroke-width="0.08"/>
       <path d="M580 258 L576 264 M664 258 L668 264" stroke-width="0.06"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">方　四門　一室在中</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">堂未立　而其圖已具</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">方　四门　一室在中</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">堂未立　而其图已具</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具堂图</text>
-    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">立明堂　以朝諸侯</text>
+    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">立明堂　以朝诸侯</text>
   </g>
 
   <g>
@@ -65,10 +65,10 @@ A_HTML = r"""
       </g>
       <path d="M586 268 L582 272 M654 268 L658 272" stroke-width="0.06"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">橋鈕　方　界格</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">官之名　非學之名</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">桥钮　方　界格</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">官之名　非学之名</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一枚博士印</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">景帝之世　仲舒為博士</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">景帝之世　仲舒为博士</text>
   </g>
 </svg>
 <div style="text-align:center;font-size:11.5px;color:#6B655C;margin-top:2px;letter-spacing:.5px">
@@ -82,7 +82,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　三復</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　三复</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M104 186 L160 186 L160 244 L104 244 Z" stroke-width="0.24"/>
@@ -92,10 +92,10 @@ B_HTML = r"""
       <path d="M104 214 L216 214 M104 232 L216 232" stroke-width="0.05"/>
       <path d="M104 244 L100 248 M216 254 L220 258" stroke-width="0.06"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三牘　一疊　後者在前</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三復而其歸一</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三牍　一叠　后者在前</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三复而其归一</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">三具策牍</text>
-    <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一問而三對　對愈詳</text>
+    <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一问而三对　对愈详</text>
   </g>
 
   <g>
@@ -116,15 +116,15 @@ B_HTML = r"""
       <path d="M590 194 L590 188 M658 194 L658 188" stroke-width="0.06"/>
       <path d="M558 268 L554 272 M674 268 L678 272" stroke-width="0.06"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三階　四礎　而無其頂</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三阶　四础　而无其顶</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">梁不交　故堂不成</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具堂基</text>
-    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">請立而未立　其議先折</text>
+    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">请立而未立　其议先折</text>
   </g>
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　折簡</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　折简</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M592 192 L656 192 L656 226 L648 230 L592 224 Z" stroke-width="0.32"/>
@@ -137,10 +137,10 @@ B_HTML = r"""
       </g>
       <path d="M592 268 L588 272 M656 268 L660 272" stroke-width="0.06"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一簡中斷　兩段相去</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">斷者其位　存者其字</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一简中断　两段相去</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">断者其位　存者其字</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一枚折简</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一折而止　其學在後</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一折而止　其学在后</text>
   </g>
 </svg>
 <div style="text-align:center;font-size:11.5px;color:#6B655C;margin-top:2px;letter-spacing:.5px">
@@ -151,11 +151,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("策堂印", "卷一 建元　第二回　對策　堂圖　博士印", A_HTML, height=600, tip="三格：对策·堂图·博士印")
+    return page("策堂印", "卷一 建元　第二回　对策　堂图　博士印", A_HTML, height=600, tip="三格：对策·堂图·博士印")
 
 
 def b():
-    return page("復基折", "卷一 建元　第二回　三復　未立　折簡", B_HTML, height=600, tip="三格：三复·未立·折简")
+    return page("复基折", "卷一 建元　第二回　三复　未立　折简", B_HTML, height=600, tip="三格：三复·未立·折简")
 
 
 FIGS = {"lu002-a-sanwu": a, "lu002-b-sanshi": b}

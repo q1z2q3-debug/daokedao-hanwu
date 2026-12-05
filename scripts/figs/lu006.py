@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW006《第六回 和親》图"""
+"""HW006《第六回 和亲》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -52,7 +52,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　漢弩</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　汉弩</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M560 244 L690 244 L690 254 L560 254 Z" stroke-width="0.3"/>
@@ -100,7 +100,7 @@ B_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　讓書</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　让书</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M330 176 L374 176 L374 258 L330 258 Z" stroke-width="0.26"/>
@@ -114,8 +114,8 @@ B_HTML = r"""
       <path d="M330 176 L326 170 M426 174 L430 168" stroke-width="0.07"/>
       <path d="M330 258 L326 262 M426 258 L430 262" stroke-width="0.07"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">兩牘　一為詔一為讓</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">讓在辭　誅在後</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两牍　一为诏一为让</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">让在辞　诛在后</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一纸让书</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">辞先至　法则后至</text>
   </g>
@@ -137,7 +137,7 @@ B_HTML = r"""
       <path d="M694 268 L690 274 M704 268 L708 272" stroke-width="0.05"/>
       <path d="M618 232 L618 224" stroke-width="0.08"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一丘　無碑　無石</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一丘　无碑　无石</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">无谥者　史不言其谥</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一丘无谥</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">守边者死　不列侯表</text>
@@ -151,11 +151,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("帛犁弩", "卷一 建元　第六回　絮帛　田器　漢弩", A_HTML, height=600, tip="三格：絮帛·田器·汉弩")
+    return page("帛犁弩", "卷一 建元　第六回　絮帛　田器　汉弩", A_HTML, height=600, tip="三格：絮帛·田器·汉弩")
 
 
 def b():
-    return page("壁書丘", "卷一 建元　第六回　壁　讓書　丘", B_HTML, height=600, tip="三格：壁·让书·丘")
+    return page("壁书丘", "卷一 建元　第六回　壁　让书　丘", B_HTML, height=600, tip="三格：壁·让书·丘")
 
 
 FIGS = {"lu006-a-sanwu": a, "lu006-b-sanshi": b}

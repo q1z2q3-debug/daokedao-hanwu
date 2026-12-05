@@ -183,7 +183,7 @@ B_HTML = r"""
 
 
 def a():
-    return page("内篇削圖", "卷二 元朔　第十回　内篇　削县　舆图", A_HTML.replace("@SLATS@", SLATS), height=600, tip="三格：内篇·削县·舆图")
+    return page("内篇削图", "卷二 元朔　第十回　内篇　削县　舆图", A_HTML.replace("@SLATS@", SLATS), height=600, tip="三格：内篇·削县·舆图")
 
 
 def b():

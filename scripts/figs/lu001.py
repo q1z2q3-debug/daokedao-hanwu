@@ -25,13 +25,13 @@ A_HTML = r"""
       <path d="M176 238 L182 260 M182 260 L186 268" stroke-width="0.14"/>
       <path d="M126 252 L126 266 M136 252 L136 266 M146 252 L146 266 M156 252 L156 264" stroke-width="0.04"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">前高後低　三梁</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">冠在其首　而國在其上</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">前高后低　三梁</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">冠在其首　而国在其上</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一顶朝冠</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">十六即位　冠未及三加</text>
   </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">前高後低　三梁</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">冠在其首　而國在其上</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">前高后低　三梁</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">冠在其首　而国在其上</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一顶朝冠</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">十六即位　冠未及三加</text>
   </g>
@@ -54,8 +54,8 @@ A_HTML = r"""
       </g>
       <path d="M348 268 L344 272 M416 268 L420 272" stroke-width="0.06"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">方　覆斗鈕　四字界格</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一印在其手　則一牘可行</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">方　覆斗钮　四字界格</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一印在其手　则一牍可行</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一枚官印</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">丞相御史　各以其印封</text>
   </g>
@@ -64,7 +64,7 @@ A_HTML = r"""
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
     <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　牘</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　牍</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M576 196 L660 196 L660 268 L576 268 Z" stroke-width="0.34"/>
@@ -75,15 +75,15 @@ A_HTML = r"""
       <path d="M576 268 L572 272 M660 268 L664 272" stroke-width="0.06"/>
       <path d="M586 196 L586 190 L650 190 L650 196" stroke-width="0.06"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一尺之牘　四行</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">自上而下　不待其請</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一尺之牍　四行</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">自上而下　不待其请</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具诏牍</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">舉賢良方正　直言極諫</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">举贤良方正　直言极谏</text>
   </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一尺之牘　四行</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">自上而下　不待其請</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一尺之牍　四行</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">自上而下　不待其请</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具诏牍</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">舉賢良方正　直言極諫</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">举贤良方正　直言极谏</text>
   </g>
 </svg>
 <div style="text-align:center;font-size:11.5px;color:#6B655C;margin-top:2px;letter-spacing:.5px">
@@ -97,7 +97,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　簡首</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　简首</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M104 190 L120 190 L120 268 L104 268 Z" stroke-width="0.3"/>
@@ -111,17 +111,17 @@ B_HTML = r"""
       </g>
       <path d="M104 268 L100 272 M186 268 L190 272" stroke-width="0.06"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">首簡高一寸　餘簡齊</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一在其前　則餘皆附</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">首简高一寸　余简齐</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一在其前　则余皆附</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一束简首</text>
-    <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">古以元年　至是乃有號</text>
+    <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">古以元年　至是乃有号</text>
   </g>
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
     <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　兩席</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　两席</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M318 194 L424 194 L424 226 L318 226 Z" stroke-width="0.3"/>
@@ -133,15 +133,15 @@ B_HTML = r"""
       <path d="M336 238 L434 262 M434 238 L336 262 M336 244 L434 256 M336 256 L434 244 M352 238 L352 262 M376 238 L376 262 M400 238 L400 262 M422 238 L422 262" stroke-width="0.035"/>
       <path d="M330 268 L326 278 M440 268 L444 278 M330 232 L326 224 M440 232 L444 224" stroke-width="0.1"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两席　一前一後　不並列</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">並尊者　各守其分</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两席　一前一后　不并列</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">并尊者　各守其分</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">两领席</text>
-    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一主舊法　一主内事</text>
+    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一主旧法　一主内事</text>
   </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两席　一前一後　不並列</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">並尊者　各守其分</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两席　一前一后　不并列</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">并尊者　各守其分</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">两领席</text>
-    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一主舊法　一主内事</text>
+    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一主旧法　一主内事</text>
   </g>
 
   <g>
@@ -163,19 +163,19 @@ B_HTML = r"""
       <path d="M630 208 L634 212 M634 208 L630 212" stroke-width="0.08"/>
       <path d="M586 268 L582 272 M652 268 L656 272" stroke-width="0.06"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">束以兩繩　封以泥</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">束以两绳　封以泥</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">解之者　在其任</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一束简册</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">奏可而後下　下則人知所趨</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">奏可而后下　下则人知所趋</text>
   </g>
       <path d="M634 204 L638 208 M638 204 L634 208" stroke-width="0.06"/>
       <path d="M604 198 L604 268 M616 198 L616 268 M628 198 L628 268 M640 198 L640 268" stroke-width="0.07"/>
       <path d="M586 268 L582 272 M652 268 L656 272" stroke-width="0.06"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">束以兩繩　封以泥</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">束以两绳　封以泥</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">解之者　在其任</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一束简册</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">奏可而後下　下則人知所趨</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">奏可而后下　下则人知所趋</text>
   </g>
 </svg>
 <div style="text-align:center;font-size:11.5px;color:#6B655C;margin-top:2px;letter-spacing:.5px">
@@ -186,11 +186,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("冠印牘", "卷一 建元　第一回　冠　印　牘", A_HTML, height=600, tip="三格：冠·印·牍")
+    return page("冠印牍", "卷一 建元　第一回　冠　印　牍", A_HTML, height=600, tip="三格：冠·印·牍")
 
 
 def b():
-    return page("首席束", "卷一 建元　第一回　簡首　兩席　束", B_HTML, height=600, tip="三格：简首·两席·束")
+    return page("首席束", "卷一 建元　第一回　简首　两席　束", B_HTML, height=600, tip="三格：简首·两席·束")
 
 
 FIGS = {"lu001-a-sanwu": a, "lu001-b-sanshi": b}

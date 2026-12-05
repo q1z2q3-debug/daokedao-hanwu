@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW025《第二十五回 輪臺》图"""
+"""HW025《第二十五回 轮台》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -56,7 +56,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　賦</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　赋</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M516 272 L712 272" stroke-width="0.16"/>
       <path d="M554 216 L562 218 L568 224 L570 232 L568 240 L562 246 L554 248 L546 246 L540 240 L538 232 L540 224 L546 218 Z" stroke-width="0.55"/>
@@ -97,7 +97,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　詔</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　诏</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M350 268 L350 206 L410 206 L410 268 Z" stroke-width="0.75"/>
@@ -115,7 +115,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　農</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　农</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M516 272 L712 272" stroke-width="0.16"/>
       <path d="M556 268 L556 222 L600 222 L600 268" stroke-width="0.7"/>
@@ -141,9 +141,9 @@ B_HTML = HEAD + r"""
 """
 
 def a():
-    return page("一渠之复", "渠·亭·賦", A_HTML, height=600, tip="第二十五回 图一：故渠待复，列亭相望，算赋当止")
+    return page("一渠之复", "渠·亭·赋", A_HTML, height=600, tip="第二十五回 图一：故渠待复，列亭相望，算赋当止")
 
 def b():
-    return page("一牍之请", "奏·詔·農", B_HTML, height=600, tip="第二十五回 图二：奏牍请田，诏书不许，仓廪为本")
+    return page("一牍之请", "奏·诏·农", B_HTML, height=600, tip="第二十五回 图二：奏牍请田，诏书不许，仓廪为本")
 
 FIGS = {"lu025-a-sanwu": a, "lu025-b-sanshi": b}

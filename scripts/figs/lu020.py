@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW020《第二十回 樓船》图"""
+"""HW020《第二十回 楼船》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -60,7 +60,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　虛</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　虚</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M518 272 L724 272" stroke-width="0.12"/>
       <path d="M540 272 L540 216 L706 216 L706 272" stroke-width="0.28"/>
@@ -130,7 +130,7 @@ B_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　關</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　关</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M320 272 L320 214 L440 214 L440 272" stroke-width="0.3"/>
@@ -155,7 +155,7 @@ B_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　璽</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　玺</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M518 272 L724 272" stroke-width="0.12"/>
       <path d="M570 240 L666 240 L666 268 L570 268 Z" stroke-width="0.3"/>
@@ -181,9 +181,9 @@ B_HTML = r"""
 """
 
 def a():
-    return page("一石之界", "郡·徙·虛", A_HTML, height=600, tip="第二十回 图一：界石为郡，车徙为民，空城为虚")
+    return page("一石之界", "郡·徙·虚", A_HTML, height=600, tip="第二十回 图一：界石为郡，车徙为民，空城为虚")
 
 def b():
-    return page("一楼之船", "舟·關·璽", B_HTML, height=600, tip="第二十回 图二：楼船载众，关禁成敌，玺刻生兵")
+    return page("一楼之船", "舟·关·玺", B_HTML, height=600, tip="第二十回 图二：楼船载众，关禁成敌，玺刻生兵")
 
 FIGS = {"lu020-a-sanwu": a, "lu020-b-sanshi": b}

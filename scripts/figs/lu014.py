@@ -9,7 +9,7 @@ A_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　銀印</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　银印</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M96 240 L154 240 L162 232 L104 232 Z" stroke-width="0.2"/>
@@ -33,7 +33,7 @@ A_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　函節</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　函节</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M326 240 L430 240 L430 268 L326 268 Z" stroke-width="0.28"/>
@@ -56,7 +56,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　樓船</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　楼船</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M540 246 L700 246 L676 268 L564 268 Z" stroke-width="0.32"/>
@@ -93,7 +93,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　除關</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　除关</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L240 272" stroke-width="0.12"/>
       <path d="M52 220 L228 220 L228 268 L52 268 Z" stroke-width="0.3"/>
@@ -177,11 +177,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("印節船", "卷二 元狩　第十四回　銀印　函節　樓船", A_HTML, height=600, tip="三格：银印·函节·楼船")
+    return page("印节船", "卷二 元狩　第十四回　银印　函节　楼船", A_HTML, height=600, tip="三格：银印·函节·楼船")
 
 
 def b():
-    return page("關火界", "卷二 元狩　第十四回　除關　番禺　九郡", B_HTML, height=600, tip="三格：除关·番禺火·九郡界")
+    return page("关火界", "卷二 元狩　第十四回　除关　番禺　九郡", B_HTML, height=600, tip="三格：除关·番禺火·九郡界")
 
 
 FIGS = {"lu014-a-sanwu": a, "lu014-b-sanshi": b}

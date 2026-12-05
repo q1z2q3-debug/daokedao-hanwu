@@ -35,7 +35,7 @@ A_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　獄</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　狱</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M318 272 L318 206 L442 206 L442 272" stroke-width="0.32"/>
@@ -141,7 +141,7 @@ B_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　車</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　车</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M518 272 L724 272" stroke-width="0.12"/>
       <path d="M556 252 L668 252 L668 216 L556 216 Z" stroke-width="0.28"/>
@@ -169,9 +169,9 @@ B_HTML = r"""
 """
 
 def a():
-    return page("一律之具", "律·獄·尺", A_HTML, height=600, tip="第十八回 图一：法为具，狱为门，尺为律")
+    return page("一律之具", "律·狱·尺", A_HTML, height=600, tip="第十八回 图一：法为具，狱为门，尺为律")
 
 def b():
-    return page("一鄣之险", "鄣·缿·車", B_HTML, height=600, tip="第十八回 图二：一言杀士，一缿告人，一车薄葬")
+    return page("一鄣之险", "鄣·缿·车", B_HTML, height=600, tip="第十八回 图二：一言杀士，一缿告人，一车薄葬")
 
 FIGS = {"lu018-a-sanwu": a, "lu018-b-sanshi": b}

@@ -68,7 +68,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　寶鼎</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　宝鼎</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M582 216 L666 216 L654 252 L594 252 Z" stroke-width="0.3"/>
@@ -103,7 +103,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　竈</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　灶</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M78 226 L206 226 L206 268 L78 268 Z" stroke-width="0.3"/>
@@ -152,7 +152,7 @@ B_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　烏號</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　乌号</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M624 178 C588 190 584 240 624 258" stroke-width="0.34"/>
@@ -178,11 +178,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("印露鼎", "卷二 元狩　第十五回　六印　承露　寶鼎", A_HTML, height=600, tip="三格：六印·承露柱·宝鼎")
+    return page("印露鼎", "卷二 元狩　第十五回　六印　承露　宝鼎", A_HTML, height=600, tip="三格：六印·承露柱·宝鼎")
 
 
 def b():
-    return page("竈帷弓", "卷二 元狩　第十五回　竈　帷　烏號", B_HTML, height=600, tip="三格：祠灶·帷望·乌号弓")
+    return page("灶帷弓", "卷二 元狩　第十五回　灶　帷　乌号", B_HTML, height=600, tip="三格：祠灶·帷望·乌号弓")
 
 
 FIGS = {"lu015-a-sanwu": a, "lu015-b-sanshi": b}

@@ -34,7 +34,7 @@ A_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　上書</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　上书</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M330 200 L430 200 L430 262 L330 262 Z" stroke-width="0.3"/>
@@ -47,7 +47,7 @@ A_HTML = r"""
       <path d="M338 254 L426 254" stroke-width="0.08"/>
       <path d="M430 200 L438 196 M430 262 L438 266" stroke-width="0.08"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一卷之書　九事在內</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一卷之书　九事在内</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">八在律令　一在兵</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一卷上书</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">朝奏暮召　一日而进</text>
@@ -70,8 +70,8 @@ A_HTML = r"""
         <path d="M690 268 L698 252 M704 268 L712 252 M698 242 L706 226"/>
       </g>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三足兩耳　食在鼎中</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">生食於此　死烹於此</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三足两耳　食在鼎中</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">生食于此　死烹于此</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具五鼎</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">同其名　而异其实</text>
   </g>
@@ -87,7 +87,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　闕下</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　阙下</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M72 272 L72 200 L104 200 L104 272 Z" stroke-width="0.3"/>
@@ -103,7 +103,7 @@ B_HTML = r"""
       <path d="M116 266 L116 258 M120 266 L120 256 M160 266 L160 256 M164 266 L164 258" stroke-width="0.05"/>
       <path d="M72 272 L64 274 M210 272 L218 274" stroke-width="0.06"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">兩闕相向　書自此入</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两阙相向　书自此入</text>
     <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">朝奏暮召　一日之事</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一阙上书</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">布衣至此　一步而天</text>
@@ -111,7 +111,7 @@ B_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　絕門</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　绝门</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M312 196 L368 196 L368 266 L312 266 Z" stroke-width="0.3"/>
@@ -127,7 +127,7 @@ B_HTML = r"""
       </g>
       <path d="M312 266 L304 270 M432 266 L440 270" stroke-width="0.08"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">門閉　橫木加其上</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">门闭　横木加其上</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">吾与诸君绝矣</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一门绝客</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">绝者　所以自明其不假</text>
@@ -135,7 +135,7 @@ B_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　詔</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　诏</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M560 190 L676 190 L676 262 L560 262 Z" stroke-width="0.34"/>
@@ -155,7 +155,7 @@ B_HTML = r"""
       <path d="M704 244 L710 244 M704 250 L710 250" stroke-width="0.08"/>
       <path d="M698 230 L704 226 M698 270 L704 274" stroke-width="0.08"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">詔版　朱書其名</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">诏版　朱书其名</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一人之罪　一族之死</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一诏族之</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">制在其手　而身在其祸</text>
@@ -169,11 +169,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("恩書鼎", "卷二 元朔　第九回　推恩　上書　五鼎", A_HTML, height=600, tip="三格：推恩·上书·五鼎")
+    return page("恩书鼎", "卷二 元朔　第九回　推恩　上书　五鼎", A_HTML, height=600, tip="三格：推恩·上书·五鼎")
 
 
 def b():
-    return page("闕門詔", "卷二 元朔　第九回　闕下　絕門　詔", B_HTML, height=600, tip="三格：阙下·绝门·诏")
+    return page("阙门诏", "卷二 元朔　第九回　阙下　绝门　诏", B_HTML, height=600, tip="三格：阙下·绝门·诏")
 
 
 FIGS = {"lu009-a-sanwu": a, "lu009-b-sanshi": b}

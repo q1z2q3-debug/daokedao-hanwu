@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW003《第三回 東甌》图"""
+"""HW003《第三回 东瓯》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -21,15 +21,15 @@ A_HTML = r"""
       <path d="M100 202 L124 202 M156 202 L180 202" stroke-width="0.1"/>
       <path d="M134 232 L146 232" stroke-width="0.1" stroke-dasharray="2 3"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">兩半　相齒　合而後發</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一齒之差　則兵不出</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两半　相齿　合而后发</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一齿之差　则兵不出</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具兵符</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">左在朝　右在郡</text>
   </g>
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　漢節</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　汉节</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M366 272 L366 200 M374 272 L374 200" stroke-width="0.3"/>
@@ -49,10 +49,10 @@ A_HTML = r"""
       <path d="M366 246 L370 252 M390 246 L386 252" stroke-width="0.08"/>
       <path d="M378 268 L374 272 M382 268 L386 272" stroke-width="0.06"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一柄　三節　垂旄</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一柄　三节　垂旄</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">非符而其行如符</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一枚汉节</text>
-    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">持節發兵　一使之身</text>
+    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">持节发兵　一使之身</text>
   </g>
 
   <g>
@@ -74,7 +74,7 @@ A_HTML = r"""
     </g>
   </g>
   </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一槳　一桅　無帆</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一桨　一桅　无帆</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">其至在天　不在人</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具海舟</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">浮海而救　兵未至</text>
@@ -91,7 +91,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　圍</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　围</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <ellipse cx="141" cy="234" rx="86" ry="46" stroke-width="0.22" stroke-dasharray="5 4"/>
@@ -103,10 +103,10 @@ B_HTML = r"""
       <path d="M110 216 L110 256 M172 216 L172 256" stroke-width="0.06"/>
       <path d="M96 240 L100 240 M182 240 L186 240 M141 194 L141 200 M141 268 L141 274" stroke-width="0.1"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一城在中　一圍在外</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">圍者不攻　攻者不入</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一城在中　一围在外</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">围者不攻　攻者不入</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一围之城</text>
-    <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">閩越圍東甌　城不閉</text>
+    <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">闽越围东瓯　城不闭</text>
   </g>
 
   <g>
@@ -129,10 +129,10 @@ B_HTML = r"""
       <path d="M380 226 Q382 214 390 216 Q398 218 396 226" stroke-width="0.18"/>
       <path d="M366 218 L384 216" stroke-width="0.08"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一車　兩輪　三囊</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">其載不重　其行千里</text>
-    <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具行車</text>
-    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">舉國内徙　處江淮間</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一车　两轮　三囊</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">其载不重　其行千里</text>
+    <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具行车</text>
+    <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">举国内徙　处江淮间</text>
   </g>
 
   <g>
@@ -157,10 +157,10 @@ B_HTML = r"""
       <path d="M584 268 L580 272 M652 268 L656 272" stroke-width="0.06"/>
     </g>
   </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">欄在　綆在　而無汲者</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">井不改　其水為死水</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">栏在　绠在　而无汲者</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">井不改　其水为死水</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一口空井</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">其地空　其城為墟</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">其地空　其城为墟</text>
   </g>
 </svg>
 <div style="text-align:center;font-size:11.5px;color:#6B655C;margin-top:2px;letter-spacing:.5px">
@@ -171,11 +171,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("符節舟", "卷一 建元　第三回　兵符　漢節　浮海", A_HTML, height=600, tip="三格：兵符·汉节·海舟")
+    return page("符节舟", "卷一 建元　第三回　兵符　汉节　浮海", A_HTML, height=600, tip="三格：兵符·汉节·海舟")
 
 
 def b():
-    return page("圍徙空", "卷一 建元　第三回　圍　徙　空井", B_HTML, height=600, tip="三格：围·徙·空井")
+    return page("围徙空", "卷一 建元　第三回　围　徙　空井", B_HTML, height=600, tip="三格：围·徙·空井")
 
 
 FIGS = {"lu003-a-sanwu": a, "lu003-b-sanshi": b}

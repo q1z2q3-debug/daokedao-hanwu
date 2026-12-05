@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW027《第二十七回 遺詔》图"""
+"""HW027《第二十七回 遗诏》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -29,7 +29,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　喪</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　丧</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M330 272 L330 220 M430 272 L430 220" stroke-width="0.65"/>
@@ -51,7 +51,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　罷</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　罢</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M516 272 L712 272" stroke-width="0.16"/>
       <path d="M566 272 L566 214 L686 214 L686 272" stroke-width="0.7"/>
@@ -75,7 +75,7 @@ A_HTML = HEAD + r"""
 B_HTML = HEAD + r"""
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　璽</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　玺</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M44 272 L238 272" stroke-width="0.16"/>
       <path d="M100 216 L128 216 L128 242 L100 242 Z" stroke-width="0.55"/>
@@ -115,7 +115,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　賜</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　赐</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M516 272 L712 272" stroke-width="0.16"/>
       <path d="M552 244 A13 5 0 1 0 552 244.1" stroke-width="0"/>
@@ -141,9 +141,9 @@ B_HTML = HEAD + r"""
 """
 
 def a():
-    return page("一检之信", "封·喪·罷", A_HTML, height=600, tip="第二十七回 图一：封检加玺，素幄哭临，封条待罢")
+    return page("一检之信", "封·丧·罢", A_HTML, height=600, tip="第二十七回 图一：封检加玺，素幄哭临，封条待罢")
 
 def b():
-    return page("一玺之六", "璽·陵·賜", B_HTML, height=600, tip="第二十七回 图二：六玺分行，茂陵覆斗，赐金有差")
+    return page("一玺之六", "玺·陵·赐", B_HTML, height=600, tip="第二十七回 图二：六玺分行，茂陵覆斗，赐金有差")
 
 FIGS = {"lu027-a-sanwu": a, "lu027-b-sanshi": b}

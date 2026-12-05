@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW011《第十一回 張騫》图"""
+"""HW011《第十一回 张骞》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -9,7 +9,7 @@ A_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　漢節</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　汉节</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M141 266 L141 190" stroke-width="0.32"/>
@@ -176,11 +176,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("節圖印", "卷三 元狩　第十一回　漢節　道里　博望", A_HTML, height=600, tip="三格：汉节·道里·博望印")
+    return page("节图印", "卷三 元狩　第十一回　汉节　道里　博望", A_HTML, height=600, tip="三格：汉节·道里·博望印")
 
 
 def b():
-    return page("塞廬關", "卷三 元狩　第十一回　出塞　穹廬　入關", B_HTML, height=600, tip="三格：出塞·穹庐·入关")
+    return page("塞庐关", "卷三 元狩　第十一回　出塞　穹庐　入关", B_HTML, height=600, tip="三格：出塞·穹庐·入关")
 
 
 FIGS = {"lu011-a-sanwu": a, "lu011-b-sanshi": b}

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW019《第十九回 均輸》图"""
+"""HW019《第十九回 均输》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -9,7 +9,7 @@ A_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　幣</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　币</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M76 268 L76 198 L206 198 L206 268 Z" stroke-width="0.3"/>
@@ -32,7 +32,7 @@ A_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　鹽</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　盐</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M310 240 L310 272 L454 272 L454 240" stroke-width="0.3"/>
@@ -57,7 +57,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　緡</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　缗</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M518 272 L724 272" stroke-width="0.12"/>
       <path d="M532 216 Q618 262 706 214" stroke-width="0.16"/>
@@ -112,7 +112,7 @@ B_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　倉</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　仓</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M330 268 L330 214 Q380 196 430 214 L430 268" stroke-width="0.3"/>
@@ -160,9 +160,9 @@ B_HTML = r"""
 """
 
 def a():
-    return page("一币之直", "幣·鹽·緡", A_HTML, height=600, tip="第十九回 图一：皮币为令，牢盆为器，缗钱为算")
+    return page("一币之直", "币·盐·缗", A_HTML, height=600, tip="第十九回 图一：皮币为令，牢盆为器，缗钱为算")
 
 def b():
-    return page("一漕之倍", "漕·倉·市", B_HTML, height=600, tip="第十九回 图二：漕倍则力尽，仓陈则粟腐，市列则官商争")
+    return page("一漕之倍", "漕·仓·市", B_HTML, height=600, tip="第十九回 图二：漕倍则力尽，仓陈则粟腐，市列则官商争")
 
 FIGS = {"lu019-a-sanwu": a, "lu019-b-sanshi": b}

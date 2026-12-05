@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW012《第十二回 渾邪》图"""
+"""HW012《第十二回 浑邪》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -23,7 +23,7 @@ A_HTML = r"""
       </g>
       <path d="M52 272 L44 275 M204 272 L212 275" stroke-width="0.06"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">山有口　道出其間</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">山有口　道出其间</text>
     <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">失其山者　失其生</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一山焉支</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">其草美　其歌哀</text>
@@ -169,7 +169,7 @@ B_HTML = r"""
 
 
 def a():
-    return page("山印圖", "卷二 元狩　第十二回　焉支　封泥　河西", A_HTML, height=600, tip="三格：焉支·封泥印·河西图")
+    return page("山印图", "卷二 元狩　第十二回　焉支　封泥　河西", A_HTML, height=600, tip="三格：焉支·封泥印·河西图")
 
 
 def b():

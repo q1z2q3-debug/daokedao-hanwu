@@ -80,7 +80,7 @@ A_HTML = r"""
     <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">筑宫其上　名曰宣房</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">宫者记处　非以居人</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一宫之印</text>
-    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">宫在隄上　示後人以曾塞</text>
+    <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">宫在隄上　示后人以曾塞</text>
   </g>
 </svg>
 </div>
@@ -91,7 +91,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　決</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　决</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M52 272 L52 250 L94 226 L118 226 L118 272" stroke-width="0.28"/>
@@ -173,6 +173,6 @@ def a():
     return page("一隄之束", "隄·楗·宫", A_HTML, height=600, tip="第十七回 图一：隄者束水，楗者拒水，宫者记塞")
 
 def b():
-    return page("一决之口", "決·璧·歌", B_HTML, height=600, tip="第十七回 图二：决者人之决，歌者人之歌")
+    return page("一决之口", "决·璧·歌", B_HTML, height=600, tip="第十七回 图二：决者人之决，歌者人之歌")
 
 FIGS = {"lu017-a-sanwu": a, "lu017-b-sanshi": b}

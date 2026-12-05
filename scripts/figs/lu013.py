@@ -9,7 +9,7 @@ A_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　武剛車</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　武刚车</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M92 202 L194 202 L194 238 L92 238 Z" stroke-width="0.32"/>
@@ -35,7 +35,7 @@ A_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　大司馬</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　大司马</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M344 232 L418 232 L418 266 L344 266 Z" stroke-width="0.3"/>
@@ -95,7 +95,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　風</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　风</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M112 272 L112 194" stroke-width="0.26"/>
@@ -172,11 +172,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("車印壇", "卷二 元狩　第十三回　武剛車　大司馬　封土", A_HTML, height=600, tip="三格：武刚车·大司马印·封土")
+    return page("车印坛", "卷二 元狩　第十三回　武刚车　大司马　封土", A_HTML, height=600, tip="三格：武刚车·大司马印·封土")
 
 
 def b():
-    return page("旗城海", "卷二 元狩　第十三回　風　信城　翰海", B_HTML, height=600, tip="三格：风旗·信城·翰海")
+    return page("旗城海", "卷二 元狩　第十三回　风　信城　翰海", B_HTML, height=600, tip="三格：风旗·信城·翰海")
 
 
 FIGS = {"lu013-a-sanwu": a, "lu013-b-sanshi": b}

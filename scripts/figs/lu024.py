@@ -31,7 +31,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　門</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　门</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M330 272 L330 204 L380 204 L380 272" stroke-width="0.65"/>
@@ -79,7 +79,7 @@ A_HTML = HEAD + r"""
 B_HTML = HEAD + r"""
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　臺</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　台</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M44 274 L238 274" stroke-width="0.16"/>
       <path d="M96 274 L96 248 L186 248 L186 274" stroke-width="0.65"/>
@@ -101,7 +101,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　獄</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　狱</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 274 L484 274" stroke-width="0.16"/>
       <path d="M316 274 L316 190 L448 190 L448 274" stroke-width="0.75"/>
@@ -146,9 +146,9 @@ B_HTML = HEAD + r"""
 
 
 def a():
-    return page("一宫之思", "宫·門·印", A_HTML, height=600, tip="第二十四回 图一：思宫不居，闭门拒诏，相印之默")
+    return page("一宫之思", "宫·门·印", A_HTML, height=600, tip="第二十四回 图一：思宫不居，闭门拒诏，相印之默")
 
 def b():
-    return page("一台之望", "臺·獄·田", B_HTML, height=600, tip="第二十四回 图二：望思之台，狱室之暗，代田之利")
+    return page("一台之望", "台·狱·田", B_HTML, height=600, tip="第二十四回 图二：望思之台，狱室之暗，代田之利")
 
 FIGS = {"lu024-a-sanwu": a, "lu024-b-sanshi": b}

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW021《第二十一回 貳師》图"""
+"""HW021《第二十一回 贰师》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -69,7 +69,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　斷</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　断</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M520 272 L732 272" stroke-width="0.16"/>
       <path d="M522 230 L730 230 M522 258 L730 258" stroke-width="0.6"/>
@@ -124,7 +124,7 @@ B_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　節</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　节</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M376 176 L376 258 M384 176 L384 258" stroke-width="0.6"/>
@@ -181,9 +181,9 @@ B_HTML = r"""
 """
 
 def a():
-    return page("一城之水", "宛·金·斷", A_HTML, height=600, tip="第二十一回 图一：宛城汲外水，金马为币，决源断流")
+    return page("一城之水", "宛·金·断", A_HTML, height=600, tip="第二十一回 图一：宛城汲外水，金马为币，决源断流")
 
 def b():
-    return page("一印之侯", "印·節·亭", B_HTML, height=600, tip="第二十一回 图二：侯印出赏，汉节致远，边亭置吏")
+    return page("一印之侯", "印·节·亭", B_HTML, height=600, tip="第二十一回 图二：侯印出赏，汉节致远，边亭置吏")
 
 FIGS = {"lu021-a-sanwu": a, "lu021-b-sanshi": b}

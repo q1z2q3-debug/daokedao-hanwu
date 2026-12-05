@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW030《第三十回 論》图"""
+"""HW030《第三十回 论》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -9,7 +9,7 @@ HEAD = '<div style="max-width:820px;margin:0 auto">\n<svg viewBox="0 30 760 364"
 A_HTML = HEAD + r"""
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　簡</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　简</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M44 272 L238 272" stroke-width="0.16"/>
       <path d="M70 226 L86 226 L86 268 L70 268 Z" stroke-width="0.5"/>
@@ -34,7 +34,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　紀</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　纪</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M282 272 L476 272" stroke-width="0.16"/>
       <path d="M304 268 L304 238 L448 238 L448 268 Z" stroke-width="0.7"/>
@@ -100,7 +100,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　鏡</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　镜</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M282 272 L476 272" stroke-width="0.16"/>
       <circle cx="360" cy="248" r="30" stroke-width="0.75"/>
@@ -121,7 +121,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　燼</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　烬</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M520 272 L714 272" stroke-width="0.16"/>
       <path d="M564 256 L656 256 L646 268 L574 268 Z" stroke-width="0.7"/>
@@ -135,7 +135,7 @@ B_HTML = HEAD + r"""
       <path d="M666 264 L690 264 L688 270 L668 270 Z" stroke-width="0.4"/>
       <path d="M670 264 L672 258 M680 264 L678 258" stroke-width="0.25"/>
     </g>
-    <text x="610" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">灯尽而烬存　烬不復燃</text>
+    <text x="610" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">灯尽而烬存　烬不复燃</text>
     <text x="610" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一环之止　不足以止其环</text>
     <text x="610" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一烬之灯</text>
     <text x="610" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">成于其制　败于其制之失守</text>
@@ -145,9 +145,9 @@ B_HTML = HEAD + r"""
 """
 
 def a():
-    return page("一简之残", "簡·紀·筆", A_HTML, height=600, tip="第三十回 图一：残简散置，箧藏百三十篇，笔削以退")
+    return page("一简之残", "简·纪·笔", A_HTML, height=600, tip="第三十回 图一：残简散置，箧藏百三十篇，笔削以退")
 
 def b():
-    return page("一概之平", "量·鏡·燼", B_HTML, height=600, tip="第三十回 图二：斗斛与概，镜以照形，灯尽烬存")
+    return page("一概之平", "量·镜·烬", B_HTML, height=600, tip="第三十回 图二：斗斛与概，镜以照形，灯尽烬存")
 
 FIGS = {"lu030-a-sanwu": a, "lu030-b-sanshi": b}

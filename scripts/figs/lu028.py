@@ -33,7 +33,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　屬</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　属</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M282 272 L476 272" stroke-width="0.16"/>
       <path d="M306 250 L450 250" stroke-width="0.7"/>
@@ -85,7 +85,7 @@ A_HTML = HEAD + r"""
 B_HTML = HEAD + r"""
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　斂</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　敛</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M44 274 L238 274" stroke-width="0.16"/>
       <path d="M74 230 L204 230 L204 268 L74 268 Z" stroke-width="0.7"/>
@@ -149,9 +149,9 @@ B_HTML = HEAD + r"""
 """
 
 def a():
-    return page("一疾之烛", "疾·屬·崩", A_HTML, height=600, tip="第二十八回 图一：卧内席几烛，四印并命，辒辌秘载")
+    return page("一疾之烛", "疾·属·崩", A_HTML, height=600, tip="第二十八回 图一：卧内席几烛，四印并命，辒辌秘载")
 
 def b():
-    return page("一棺之四", "斂·葬·民", B_HTML, height=600, tip="第二十八回 图二：梓宫四重，陵邑徙民，五铢如故")
+    return page("一棺之四", "敛·葬·民", B_HTML, height=600, tip="第二十八回 图二：梓宫四重，陵邑徙民，五铢如故")
 
 FIGS = {"lu028-a-sanwu": a, "lu028-b-sanshi": b}

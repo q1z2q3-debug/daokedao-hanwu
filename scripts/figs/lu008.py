@@ -9,7 +9,7 @@ A_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　犁鏵</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　犁铧</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M100 210 Q142 206 184 210 L154 270 Q142 275 130 270 Z" stroke-width="0.34"/>
@@ -19,8 +19,8 @@ A_HTML = r"""
       <path d="M136 194 L136 210 M148 194 L148 210" stroke-width="0.07"/>
       <path d="M100 210 L96 206 M184 210 L188 206" stroke-width="0.06"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">鐵鏵　上有銎</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">鏵入土　則河南可田</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">铁铧　上有銎</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">铧入土　则河南可田</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具犁铧</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">器不改　而地易主</text>
   </g>
@@ -49,7 +49,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　鹽印</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　盐印</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M584 236 L650 236 L650 268 L584 268 Z" stroke-width="0.34"/>
@@ -63,7 +63,7 @@ A_HTML = r"""
         <path d="M674 252 L680 242 L686 252 Z"/>
       </g>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">鼻鈕　鹽官之印</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">鼻钮　盐官之印</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">官自卖　则价不由市</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一枚盐印</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">盐铁之利　以佐边费</text>
@@ -95,7 +95,7 @@ B_HTML = r"""
       <path d="M62 234 L62 266 M216 234 L216 266" stroke-width="0.12"/>
       <path d="M62 266 L54 270 M216 266 L224 270" stroke-width="0.06"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">兩塞相望　河貫其中</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两塞相望　河贯其中</text>
     <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">因河为固　则不筑墙</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一河为塞</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">省于筑　而费于守</text>
@@ -103,7 +103,7 @@ B_HTML = r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　倉</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　仓</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M324 240 L436 240 L436 264 L324 264 Z" stroke-width="0.3"/>
@@ -116,7 +116,7 @@ B_HTML = r"""
       <path d="M380 210 L380 204" stroke-width="0.1"/>
       <path d="M324 264 L316 268 M436 264 L444 268" stroke-width="0.08"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">倉在城中　粟在其内</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">仓在城中　粟在其内</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">粟在其城　则民不徙</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一仓在城</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">守者不去　以其有粟</text>
@@ -124,7 +124,7 @@ B_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　大將軍印</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　大将军印</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M556 262 L680 262 L680 270 L556 270 Z" stroke-width="0.24"/>
@@ -139,7 +139,7 @@ B_HTML = r"""
       <path d="M690 236 L701 228 L712 236" stroke-width="0.14"/>
       <path d="M696 262 L696 242 M706 262 L706 242" stroke-width="0.05"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">印在案上　拜在軍中</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">印在案上　拜在军中</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">位在丞相上　而功在其先</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一印在军</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">诸将皆属　属者其制</text>
@@ -153,11 +153,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("鏵粟鹽", "卷一 建元　第八回　犁鏵　粟　鹽印", A_HTML, height=600, tip="三格：犁铧·粟·盐印")
+    return page("铧粟盐", "卷一 建元　第八回　犁铧　粟　盐印", A_HTML, height=600, tip="三格：犁铧·粟·盐印")
 
 
 def b():
-    return page("河倉印", "卷一 建元　第八回　河塞　倉　大將軍印", B_HTML, height=600, tip="三格：河塞·仓·大将军印")
+    return page("河仓印", "卷一 建元　第八回　河塞　仓　大将军印", B_HTML, height=600, tip="三格：河塞·仓·大将军印")
 
 
 FIGS = {"lu008-a-sanwu": a, "lu008-b-sanshi": b}

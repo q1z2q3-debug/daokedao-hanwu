@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW022《第二十二回 巫蠱》图"""
+"""HW022《第二十二回 巫蛊》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -9,7 +9,7 @@ HEAD = '<div style="max-width:820px;margin:0 auto">\n<svg viewBox="0 30 760 364"
 A_HTML = HEAD + r"""
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　簡</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　简</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M44 272 L238 272" stroke-width="0.16"/>
       <path d="M84 254 L176 254 L176 226 L84 226 Z" stroke-width="0.7"/>
@@ -32,7 +32,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　鍤</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　锸</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M330 268 L430 268 L430 254 L330 254 Z" fill="#3B3630" opacity="0.22" stroke="none"/>
@@ -53,7 +53,7 @@ A_HTML = HEAD + r"""
     </g>
     <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">掘地纵横　求木人</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">坏御座　掘地无所得</text>
-    <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一鍤之入</text>
+    <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一锸之入</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">不择地者　不择人</text>
   </g>
 
@@ -111,7 +111,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　門</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　门</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M322 272 L322 204 L438 204 L438 272" stroke-width="0.7"/>
@@ -136,7 +136,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　臺</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　台</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M520 272 L732 272" stroke-width="0.16"/>
       <path d="M552 272 L684 272 L672 250 L564 250 Z" stroke-width="0.7"/>
@@ -162,9 +162,9 @@ B_HTML = HEAD + r"""
 """
 
 def a():
-    return page("一言之众", "簡·鍤·案", A_HTML, height=600, tip="第二十二回 图一：道上之简成疑，一锸入地，案卷成狱")
+    return page("一言之众", "简·锸·案", A_HTML, height=600, tip="第二十二回 图一：道上之简成疑，一锸入地，案卷成狱")
 
 def b():
-    return page("一木之六", "桐·門·臺", B_HTML, height=600, tip="第二十二回 图二：桐木六枚，一门之开，湖上望思")
+    return page("一木之六", "桐·门·台", B_HTML, height=600, tip="第二十二回 图二：桐木六枚，一门之开，湖上望思")
 
 FIGS = {"lu022-a-sanwu": a, "lu022-b-sanshi": b}

@@ -81,7 +81,7 @@ A_HTML = HEAD + r"""
 B_HTML = HEAD + r"""
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　鹽</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　盐</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M44 272 L238 272" stroke-width="0.16"/>
       <path d="M76 242 L164 242 L152 268 L88 268 Z" stroke-width="0.75"/>
@@ -129,7 +129,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　變</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　变</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M520 272 L714 272" stroke-width="0.16"/>
       <path d="M556 272 L556 226 L650 226 L650 272" stroke-width="0.7"/>
@@ -155,6 +155,6 @@ def a():
     return page("一殿之虚", "幼·光·燕", A_HTML, height=600, tip="第二十九回 图一：殿座虚设，尚书门牍，燕邸之车")
 
 def b():
-    return page("一釜之盐", "鹽·武·變", B_HTML, height=600, tip="第二十九回 图二：铁釜榷酤，节旄尽落，廷尉之门")
+    return page("一釜之盐", "盐·武·变", B_HTML, height=600, tip="第二十九回 图二：铁釜榷酤，节旄尽落，廷尉之门")
 
 FIGS = {"lu029-a-sanwu": a, "lu029-b-sanshi": b}

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW023《第二十三回 據》图"""
+"""HW023《第二十三回 据》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -29,7 +29,7 @@ A_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　約</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　约</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M312 210 L360 210 L360 230 L354 230 L360 240 L354 240 L360 250 L354 250 L360 260 L360 268 L312 268 Z" stroke-width="0.7"/>
@@ -44,7 +44,7 @@ A_HTML = HEAD + r"""
       <path d="M428 268 L452 268" stroke-width="0.12"/>
     </g>
     <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">愿君侯早请昌邑王</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">为太子　屈氂许之</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">为太子　屈牦许之</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一约之私</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一辞而许　即为相应</text>
   </g>
@@ -96,7 +96,7 @@ B_HTML = HEAD + r"""
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　車</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　车</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.4">
       <path d="M280 272 L484 272" stroke-width="0.16"/>
       <path d="M322 240 L404 240 L404 210 L322 210 Z" stroke-width="0.7"/>
@@ -115,7 +115,7 @@ B_HTML = HEAD + r"""
       <path d="M284 250 L288 260" stroke-width="0.35"/>
       <path d="M404 240 L414 240" stroke-width="0.2"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">载屈氂厨车以徇</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">载屈牦厨车以徇</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">要斩东市　妻子枭首</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一车之徇</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">刑于市者　刑其名</text>
@@ -150,9 +150,9 @@ B_HTML = HEAD + r"""
 """
 
 def a():
-    return page("一席之空", "嗣·約·降", A_HTML, height=600, tip="第二十三回 图一：空位待嗣，剖符为约，旗偃而降")
+    return page("一席之空", "嗣·约·降", A_HTML, height=600, tip="第二十三回 图一：空位待嗣，剖符为约，旗偃而降")
 
 def b():
-    return page("一封之书", "封·車·社", B_HTML, height=600, tip="第二十三回 图二：封检上书，厨车徇市，社前杀降")
+    return page("一封之书", "封·车·社", B_HTML, height=600, tip="第二十三回 图二：封检上书，厨车徇市，社前杀降")
 
 FIGS = {"lu023-a-sanwu": a, "lu023-b-sanshi": b}

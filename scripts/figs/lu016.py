@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW016《第十六回 封禪》图"""
+"""HW016《第十六回 封禅》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -139,7 +139,7 @@ B_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　雲光</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　云光</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M556 268 L584 224 L656 224 L684 268 Z" stroke-width="0.3"/>
@@ -171,7 +171,7 @@ def a():
 
 
 def b():
-    return page("石函雲", "卷二 元狩　第十六回　立石　石函　雲光", B_HTML, height=600, tip="三格：立石·石函·云光")
+    return page("石函云", "卷二 元狩　第十六回　立石　石函　云光", B_HTML, height=600, tip="三格：立石·石函·云光")
 
 
 FIGS = {"lu016-a-sanwu": a, "lu016-b-sanshi": b}

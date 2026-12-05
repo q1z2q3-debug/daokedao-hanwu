@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW007《第七回 龍城》图"""
+"""HW007《第七回 龙城》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -49,8 +49,8 @@ A_HTML = r"""
       <path d="M366 232 L366 248 M426 232 L426 248" stroke-width="0.06"/>
       <path d="M356 214 L352 208 M436 218 L440 212" stroke-width="0.08"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">前橋後橋　韂在其下</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">鞍在　則人附於馬</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">前桥后桥　韂在其下</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">鞍在　则人附于马</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一具鞍具</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">近马十年　乃能将其骑</text>
   </g>
@@ -69,8 +69,8 @@ A_HTML = r"""
       <path d="M592 262 L604 250 M644 263 L632 251" stroke-width="0.03"/>
       <path d="M582 268 L578 272 M654 268 L658 272" stroke-width="0.06"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">瓦鈕　方寸之印</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">侯而未邑　食在其後</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">瓦钮　方寸之印</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">侯而未邑　食在其后</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一枚侯印</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">爵在身　邑未赐</text>
   </g>
@@ -100,15 +100,15 @@ B_HTML = r"""
       <path d="M66 266 L58 270 M216 266 L224 270" stroke-width="0.08"/>
       <path d="M84 240 L84 226 M198 240 L198 226" stroke-width="0.05"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">兩墩夾門　門上一樓</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">出此門者　八百余里</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两墩夹门　门上一楼</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">出此门者　八百余里</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一塞上谷</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">门在北　而功在其外</text>
   </g>
 
   <g>
     <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　軍簿</text>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　军簿</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M280 272 L484 272" stroke-width="0.12"/>
       <path d="M326 178 L444 178 L444 262 L326 262 Z" stroke-width="0.3"/>
@@ -126,15 +126,15 @@ B_HTML = r"""
       <path d="M326 178 L322 172 M444 178 L448 172" stroke-width="0.06"/>
       <path d="M326 262 L322 266 M444 262 L448 266" stroke-width="0.06"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一歲之出　皆有簿</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">七百與七千　同书一行</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一岁之出　皆有簿</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">七百与七千　同书一行</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一簿首虏</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">数可核　而战状不可核</text>
   </g>
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　壇</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　坛</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M566 272 L670 272 Q664 258 650 256 L586 256 Q572 258 566 272" stroke-width="0.3"/>
@@ -149,7 +149,7 @@ B_HTML = r"""
       </g>
       <path d="M638 226 Q644 232 642 238" stroke-width="0.05"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三成之壇　石在其側</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">三成之坛　石在其侧</text>
     <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">祭天者　其众所聚</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一坛龙城</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">非要害　而汉兵始至此</text>
@@ -167,7 +167,7 @@ def a():
 
 
 def b():
-    return page("塞簿壇", "卷一 建元　第七回　塞　軍簿　壇", B_HTML, height=600, tip="三格：塞·军簿·坛")
+    return page("塞簿坛", "卷一 建元　第七回　塞　军簿　坛", B_HTML, height=600, tip="三格：塞·军簿·坛")
 
 
 FIGS = {"lu007-a-sanwu": a, "lu007-b-sanshi": b}

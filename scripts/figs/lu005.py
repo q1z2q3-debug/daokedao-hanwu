@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HW005《第五回 馬邑》图"""
+"""HW005《第五回 马邑》图"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from figlib_page import page
@@ -9,7 +9,7 @@ A_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　朝議</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　朝议</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M74 256 L208 256 L208 268 L74 268 Z" stroke-width="0.28"/>
@@ -27,8 +27,8 @@ A_HTML = r"""
       <path d="M154 188 L178 188 M154 202 L180 202 M154 216 L178 216 M154 230 L180 230" stroke-width="0.12"/>
       <path d="M184 168 Q189 164 194 168" stroke-width="0.08"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">兩牘相向　一言擊一言守</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">牘同　而押不同</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两牍相向　一言击一言守</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">牍同　而押不同</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一纸朝议</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">众附其守　帝从其攻</text>
   </g>
@@ -54,7 +54,7 @@ A_HTML = r"""
       <path d="M424 249 L456 249" stroke-width="0.04"/>
       <path d="M440 262 L452 262 M446 259 L446 265" stroke-width="0.06"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一囊千金　行於私室</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">一囊千金　行于私室</text>
     <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">金可易口　不易法</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一囊千金</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">赂行于下　诛出于上</text>
@@ -62,7 +62,7 @@ A_HTML = r"""
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　漢節</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　汉节</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M600 152 L600 264 M608 152 L608 264" stroke-width="0.3"/>
@@ -77,8 +77,8 @@ A_HTML = r"""
       <path d="M610 170 Q624 178 626 196 Q626 210 618 220" stroke-width="0.07"/>
       <path d="M634 214 L632 226 M638 220 L637 232 M626 224 L623 234 M618 220 L615 230" stroke-width="0.12"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">竹柄三節　旄垂於側</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">節在　則入敵境如入其庭</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">竹柄三节　旄垂于侧</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">节在　则入敌境如入其庭</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一柄汉节</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">以使为间　节为其名</text>
   </g>
@@ -94,7 +94,7 @@ B_HTML = r"""
 <svg viewBox="0 30 760 364" preserveAspectRatio="xMidYMid meet" style="width:760px;max-width:100%;height:364px;display:block">
   <g>
     <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　馬邑</text>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　马邑</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M44 272 L238 272" stroke-width="0.12"/>
       <path d="M72 204 L210 204 L210 266 L72 266 Z" stroke-width="0.32"/>
@@ -105,8 +105,8 @@ B_HTML = r"""
       <path d="M72 266 L64 270 M210 266 L218 270" stroke-width="0.08"/>
       <path d="M96 236 L96 222 M108 236 L108 222 M174 236 L174 222 M186 236 L186 222" stroke-width="0.05"/>
     </g>
-    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">六垛　一門　門不閉</text>
-    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">以城為餌　則門不敢閉</text>
+    <text x="141" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">六垛　一门　门不闭</text>
+    <text x="141" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">以城为饵　则门不敢闭</text>
     <text x="141" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一城马邑</text>
     <text x="141" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">城不改　而长吏死</text>
   </g>
@@ -128,15 +128,15 @@ B_HTML = r"""
       <path d="M372 240 L380 240 M370 256 L382 256" stroke-width="0.08"/>
       <path d="M298 268 L304 254 M312 264 L316 252 M462 268 L456 254 M448 264 L444 252" stroke-width="0.06"/>
     </g>
-    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">兩山夾口　口狹腹寬</text>
-    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">轍在　而車不返</text>
+    <text x="380" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">两山夹口　口狭腹宽</text>
+    <text x="380" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">辙在　而车不返</text>
     <text x="380" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一谷空出</text>
     <text x="380" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">伏者尽出　谷遂空</text>
   </g>
 
   <g>
     <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
-    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　泄謀</text>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　泄谋</text>
     <g fill="none" stroke="#1B1A17" stroke-width="1.1">
       <path d="M512 272 L724 272" stroke-width="0.12"/>
       <path d="M566 178 L578 178 L578 258 L566 258 Z" stroke-width="0.24"/>
@@ -154,8 +154,8 @@ B_HTML = r"""
       <path d="M684 259 L690 259" stroke-width="0.06"/>
       <path d="M690 244 L688 252 M694 246 L694 252" stroke-width="0.08"/>
     </g>
-    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">繩解　封泥落於側</text>
-    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">牒在　而謀已出</text>
+    <text x="618" y="100" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">绳解　封泥落于侧</text>
+    <text x="618" y="112" text-anchor="middle" font-size="6" fill="#8C2E23" stroke="none">牒在　而谋已出</text>
     <text x="618" y="292" text-anchor="middle" font-size="9" fill="#1B1A17" stroke="none">一牒泄谋</text>
     <text x="618" y="312" text-anchor="middle" font-size="7.5" fill="#6B655C" stroke="none">一吏之口　重于万甲</text>
   </g>
@@ -168,11 +168,11 @@ B_HTML = r"""
 
 
 def a():
-    return page("議金節", "卷一 建元　第五回　朝議　千金　漢節", A_HTML, height=600, tip="三格：朝议·千金·汉节")
+    return page("议金节", "卷一 建元　第五回　朝议　千金　汉节", A_HTML, height=600, tip="三格：朝议·千金·汉节")
 
 
 def b():
-    return page("邑谷牒", "卷一 建元　第五回　馬邑　空谷　泄謀", B_HTML, height=600, tip="三格：马邑·空谷·泄谋")
+    return page("邑谷牒", "卷一 建元　第五回　马邑　空谷　泄谋", B_HTML, height=600, tip="三格：马邑·空谷·泄谋")
 
 
 FIGS = {"lu005-a-sanwu": a, "lu005-b-sanshi": b}
